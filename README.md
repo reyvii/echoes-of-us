@@ -49,10 +49,19 @@
 
 ## ⚙️ Как это работает
 1. Пользователь отправляет боту экспорт Telegram в формате `result.json`.
-2. Telegram Webhook передаёт файл на stateless веб-сервис, развёрнутый на **Render.com**.
-3. Сервис парсит историю сообщений, считает статистику, извлекает реакции, вопросы/восклицания/предсказания, слова-паразиты и биграммы.
-4. Строятся графики: топ участников, тепловая карта активности, средняя длина сообщений, интенсивность КАПСА, топ биграмм.
-5. Бот возвращает текстовый отчёт с эмодзи-разделами и прикреплённые изображения с графиками.
+  <img width="597" height="680" alt="изображение" src="https://github.com/user-attachments/assets/cfea6c15-6fc2-495a-b365-7b9823cb569c" />
+3. Telegram Webhook передаёт файл на stateless веб-сервис, развёрнутый на **Render.com**.
+4. Сервис парсит историю сообщений, считает статистику, извлекает реакции, вопросы/восклицания/предсказания, слова-паразиты и биграммы.
+<img width="567" height="822" alt="изображение" src="https://github.com/user-attachments/assets/5fcf9edb-6925-49e2-8538-a0800a1e2cdc" />
+<img width="665" height="157" alt="изображение" src="https://github.com/user-attachments/assets/c68b3aae-2a18-48fa-bd66-23a07ed3f83b" />
+6. Строятся графики: топ участников, тепловая карта активности, средняя длина сообщений, интенсивность КАПСА, топ биграмм.
+<img width="1219" height="473" alt="изображение" src="https://github.com/user-attachments/assets/cbbd0840-6d07-411b-aa8a-66e013e3a16d" />
+<img width="1270" height="641" alt="изображение" src="https://github.com/user-attachments/assets/b7888be6-4d33-469c-abde-e528aa836282" />
+<img width="1210" height="472" alt="изображение" src="https://github.com/user-attachments/assets/de67d89d-a496-4290-9fc6-7d00bc338c5d" />
+<img width="944" height="482" alt="изображение" src="https://github.com/user-attachments/assets/a5eae7ad-c70b-4322-a8e7-44879e0d82f7" />
+<img width="1128" height="470" alt="изображение" src="https://github.com/user-attachments/assets/84a6e05e-ff7d-4a04-ad6d-066ef1d3d4b1" />
+<img width="1071" height="471" alt="изображение" src="https://github.com/user-attachments/assets/5ceec858-e453-472a-b172-41fd867a52fb" />
+8. Бот возвращает текстовый отчёт с эмодзи-разделами и прикреплённые изображения с графиками.
 ## 📦 Быстрый старт
 
 1. Клонируйте репозиторий:
