@@ -1,3 +1,18 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3b82f6&height=180&section=header&text=Echoes%20of%20us&fontSize=55&fontColor=ffffff&animation=fadeIn&desc=Telegram%20Chat%20Analytics%20Bot&descAlignY=75&descSize=20" width="100%" alt="Echoes of us banner"/>
+
+</div>
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![matplotlib](https://img.shields.io/badge/matplotlib-PNG%20charts-11557c?style=for-the-badge)
+![Render](https://img.shields.io/badge/Deploy-Render.com-46E3B7?style=for-the-badge&logo=render&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
+</div>
 # echoes-of-us
 Наш инструмент для анализа и красивой визуализации истории личных переписок. Превратите тысячи сообщений в интерактивную историю ваших взаимоотношений.
 
@@ -42,15 +57,18 @@
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/reyvii/echoes-of-us
+   cd echoes-of-us
    ```
 2. Установите зависимости:
    ```bash
-   npm install
+   pip install -r requirements.txt
    ```
-3. Запустите проект:
-   ```bash
-   npm start
+3. Задайте переменные окружения и запустите бота:
+   ```powershell
+   $env:BOT_TOKEN="ваш_токен_от_BotFather"
+   $env:WEBHOOK_URL="https://ваш-сервис.onrender.com"
+   python bot.py
    ```
 
 ## 🔒 Безопасность и конфиденциальность
